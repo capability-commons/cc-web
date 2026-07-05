@@ -1,2 +1,2 @@
 # cc-web
-The reference web app for a federated network of engineering document repositories.
+Reference web app to navigate a federated network of engineering document repositories.
